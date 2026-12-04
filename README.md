@@ -1,7 +1,7 @@
 # drafter-deployment-template-v1
 Custom calendar management for TTRPGs
-[Video Link]([https://drive.google.com/drive/u/3/home](https://drive.google.com/file/d/1EsnAgXACUZinl2USReijHXEbEzOo7ahk/view?usp=sharing))
 ---
+[Video Link](https://drive.google.com/file/d/1EsnAgXACUZinl2USReijHXEbEzOo7ahk/view?usp=sharing)
 # Important notes:
 
 > This project is intended to be broken into multiple files. When I tried to deploy it, I was getting a ModuleNotFound error for the other python files that were imported by `main`, so I just combined the files in main to get something that was running for Friday.

@@ -3,7 +3,7 @@ from drafter import *
 from dataclasses import dataclass, field
 
 
-PROGRAM_NAME = "[Temporary Program Name]"
+PROGRAM_NAME = "Cool Calendar!"
 
 set_website_title(PROGRAM_NAME)
 set_site_information(

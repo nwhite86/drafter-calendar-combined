@@ -1,6 +1,6 @@
 # drafter-deployment-template-v1
 Custom calendar management for TTRPGs
-
+[Video Link](https://drive.google.com/drive/u/3/home)
 ---
 # Important notes:
 
